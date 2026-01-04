@@ -1,0 +1,9 @@
+echo "# my-first-github" >> README.md // initially not needed
+// each file or project has to start git 
+git init
+// . means adding all file
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/shamim2005-code/my-first-github.git
+git push -u origin main
